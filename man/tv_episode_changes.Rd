@@ -26,7 +26,7 @@ The date until which to search. Format YYYY-MM-DD.
 }
 }
 \details{
-This method is used in conjunction with the /tv/{id}/changes method. This method uses the episode_id value found in the change entries.
+This method is used in conjunction with the /tv/\{id\}/changes method. This method uses the episode_id value found in the change entries.
 }
 \value{
 A list with the following fields:

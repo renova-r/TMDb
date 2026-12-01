@@ -1,11 +1,12 @@
 Package: TMDb
 Type: Package
 Title: Access to TMDb API
-Version: 1.1
-Date: 2020-03-15
-Author: Andrea Capozio <andreacapozio@gmail.com>
+Version: 1.1.9001
+Authors@R: person(given = "Andrea", family = "Capozio", role = c("aut", "cre"),
+        email = "andreacapozio@gmail.com")
 Maintainer: Andrea Capozio <andreacapozio@gmail.com>
 Description: Provides an R-interface to the TMDb API (see TMDb API on <https://developers.themoviedb.org/3/getting-started/introduction>). The Movie Database (TMDb) is a popular user editable database for movies and TV shows (see <https://www.themoviedb.org>).
+    Compatibility updates by Renova.
 License: Artistic-2.0
 LazyData: true
 Depends: R (>= 3.6), httr(>= 1.4.1), jsonlite(>= 1.6.1), stringi(>=
